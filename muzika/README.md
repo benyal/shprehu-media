@@ -59,4 +59,4 @@ Përdorime të reja, 25.11.2026 (https://archive.org/details/musopen-chopin, CC0
 
 Përdorime të reja, 27.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 27.11.2026, të pa përdorura më parë): Mazurka op. 7 nr. 4 në la bemol maxhor (Reel „Fletorja e gjyshit“), Valsi nr. 8 op. 64 nr. 3 në la bemol maxhor (Reel „Si je?“), Nocturne op. 48 nr. 2 në fa diez minor (Reel „Thirrjet e humbura“).
 
-Përdorime të reja, 28.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 28.11.2026, të pa përdorura më parë): Valsi në la bemol maxhor B. 21 (Reel „Krahasimi“), Mazurka op. 50 nr. 3 në do diez minor (Reel „Keq“), Preludi op. 28 nr. 23 në fa maxhor (Reel „Ora 01:30“).
+Përdorime të reja, 28.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 28.11.2026, të pa përdorura më parë): Valsi në la bemol maxhor B. 21 (Reel „Dikush iku jashtë“), Mazurka op. 50 nr. 3 në do diez minor (Reel „Jam keq“), Preludi op. 28 nr. 23 në fa maxhor (Reel „Ora 01:30“).
