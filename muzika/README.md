@@ -62,3 +62,5 @@ Përdorime të reja, 27.11.2026 (https://archive.org/details/musopen-chopin, CC0
 Përdorime të reja, 28.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 28.11.2026, të pa përdorura më parë): Valsi në la bemol maxhor B. 21 (Reel „Dikush iku jashtë“), Mazurka op. 50 nr. 3 në do diez minor (Reel „Jam keq“), Preludi op. 28 nr. 23 në fa maxhor (Reel „Ora 01:30“).
 
 Përdorime të reja, 29.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 29.11.2026, të pa përdorura më parë): Preludi op. 28 nr. 11 (Reel „Shalli i gjyshes“), Mazurka op. 7 nr. 3 në fa minor (Reel „Ora 18:20“), Preludi op. 28 nr. 19 (Reel „Shtëpia e gjyshes“).
+
+Përdorime të reja, 30.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 30.11.2026, të pa përdorura më parë): Nocturne op. 27 nr. 1 (Reel „Gota e ujit“), Mazurka op. 59 nr. 3 (Reel „Ora 19:00“), Preludi op. 28 nr. 9 (Reel „Çanta e nënës“).
