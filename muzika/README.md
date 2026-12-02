@@ -66,3 +66,5 @@ Përdorime të reja, 29.11.2026 (https://archive.org/details/musopen-chopin, CC0
 Përdorime të reja, 30.11.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 30.11.2026, të pa përdorura më parë): Nocturne op. 27 nr. 1 (Reel „Gota e ujit“), Mazurka op. 59 nr. 3 (Reel „Ora 19:00“), Preludi op. 28 nr. 9 (Reel „Çanta e nënës“).
 
 Përdorime të reja, 1.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 1.12.2026, të pa përdorura më parë): Nocturne op. 9 nr. 1 (Reel „Pjata e ngrohtë“), Mazurka op. 56 nr. 3 (Reel „Ora 18:45“), Preludi op. 28 nr. 5 (Reel „Mos u mërzit“).
+
+Përdorime të reja, 2.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 2.12.2026, të pa përdorura më parë): Preludi op. 28 nr. 3 (Reel „Dritarja e gjyshes“), Nocturne B. 49 (Reel „Ora 22:40“), Preludi op. 28 nr. 12 (Reel „Je mirë vërtet?“).
