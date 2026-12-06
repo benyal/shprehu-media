@@ -74,3 +74,5 @@ Përdorime të reja, 3.12.2026 (https://archive.org/details/musopen-chopin, CC0,
 Përdorime të reja, 4.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 4.12.2026, të pa përdorura më parë): Mazurka op. 50 nr. 2 (Reel „Gjilpëra e gjyshes“), Preludi op. 28 nr. 10 (Reel „Ora 06:40“), Preludi op. 28 nr. 1 (Reel „Si shkoi dita?“).
 
 Përdorime të reja, 5.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 5.12.2026, të pa përdorura më parë): Valsi B. 56 në mi minor (Reel „Fotoja në portofol“), Sonata për piano dhe violonçel op. 65, III. Largo (Reel „Ora 18:45“), Valsi op. 64 nr. 2 (Reel „Je mërzitur me mua?“).
+
+Përdorime të reja, 6.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 6.12.2026, të pa përdorura më parë): Valsi op. 34 nr. 2 (Reel „Ora e murit“), Valsi op. 70 nr. 2 (Reel „Ora 18:20“), Impromptu nr. 1 op. 29 (Reel „Ti s’ndryshon kurrë“).
