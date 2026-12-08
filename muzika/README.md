@@ -78,3 +78,5 @@ Përdorime të reja, 5.12.2026 (https://archive.org/details/musopen-chopin, CC0,
 Përdorime të reja, 6.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 6.12.2026, të pa përdorura më parë): Valsi op. 34 nr. 2 (Reel „Ora e murit“), Valsi op. 70 nr. 2 (Reel „Ora 18:20“), Impromptu nr. 1 op. 29 (Reel „Ti s’ndryshon kurrë“).
 
 Përdorime të reja, 7.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 7.12.2026, të pa përdorura më parë): Impromptu nr. 2 op. 36 (Reel „Arra e gjyshit“), Impromptu nr. 3 op. 51 (Reel „Alo, ma“), Valsi op. 34 nr. 3 (Reel „Kujdesu për veten“).
+
+Përdorime të reja, 8.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 8.12.2026, të pa përdorura më parë): Balada nr. 2 op. 38 (Reel „Kutia e butonave“), Balada nr. 3 op. 47 (Reel „Lule për veten“), Balada nr. 1 op. 23 (Reel „Kur të rritesh“).
