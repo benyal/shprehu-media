@@ -82,3 +82,5 @@ Përdorime të reja, 7.12.2026 (https://archive.org/details/musopen-chopin, CC0,
 Përdorime të reja, 8.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 8.12.2026, të pa përdorura më parë): Balada nr. 2 op. 38 (Reel „Kutia e butonave“), Balada nr. 3 op. 47 (Reel „Lule për veten“), Balada nr. 1 op. 23 (Reel „Kur të rritesh“).
 
 Përdorime të reja, 9.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 9.12.2026, të pa përdorura më parë): „Wiosna“ (Reel „Çaji i gjyshes“), Kanon në fa minor (Reel „Letër vetes“), Polonezi në sol minor B. 1 (Reel „Pse je kaq i heshtur?“).
+
+Përdorime të reja, 10.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 10.12.2026, të pa përdorura më parë): Polonezi B. 36 (Reel „Zemra s’plaket“), Fantazia op. 49 (Reel „Do t’ia dalësh“), Variacione për flaut dhe piano (Reel „Mendo pozitivisht“).
