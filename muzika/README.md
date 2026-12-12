@@ -84,3 +84,5 @@ Përdorime të reja, 8.12.2026 (https://archive.org/details/musopen-chopin, CC0,
 Përdorime të reja, 9.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 9.12.2026, të pa përdorura më parë): „Wiosna“ (Reel „Çaji i gjyshes“), Kanon në fa minor (Reel „Letër vetes“), Polonezi në sol minor B. 1 (Reel „Pse je kaq i heshtur?“).
 
 Përdorime të reja, 10.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 10.12.2026, të pa përdorura më parë): Polonezi B. 36 (Reel „Zemra s’plaket“), Fantazia op. 49 (Reel „Do t’ia dalësh“), Variacione për flaut dhe piano (Reel „Mendo pozitivisht“).
+
+Përdorime të reja, 12.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 12.12.2026, të pa përdorura më parë): Polonezi op. 26 nr. 1 (Reel „Shalli“), Polonezi B. 6 (Reel „Arrite?“), Kanon në fa minor (Reel „Harroje“).
