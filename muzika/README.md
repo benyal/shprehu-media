@@ -90,3 +90,5 @@ Përdorime të reja, 12.12.2026 (https://archive.org/details/musopen-chopin, CC0
 Përdorime të reja, 13.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 13.12.2026, të pa përdorura më parë): Polonezi B. 5 (Reel „Pyete dy herë“), Fuga në la minor B. 144 (Reel „Numri“), Fantazi-Impromptu op. 66 (Reel „Frymë“).
 
 Përdorime të reja, 14.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 14.12.2026, të pa përdorura më parë): Polonezi op. 53 (Reel „348 ditë“), Polonezi op. 26 nr. 2 (Reel „Kudo“), Polonezi op. 40 nr. 2 (Reel „Rëra“).
+
+Ripërdorime, 16.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 16.12.2026, më shumë se 14 ditë pas përdorimit të fundit): Nocturne op. 62 nr. 2 (Reel „Pema në dhjetor“), Mazurka op. 24 nr. 3 (Reel „Letra për Babadimrin“), Nocturne op. 32 nr. 1 (Reel „Hëna“).
