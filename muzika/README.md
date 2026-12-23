@@ -92,3 +92,5 @@ Përdorime të reja, 13.12.2026 (https://archive.org/details/musopen-chopin, CC0
 Përdorime të reja, 14.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 14.12.2026, të pa përdorura më parë): Polonezi op. 53 (Reel „348 ditë“), Polonezi op. 26 nr. 2 (Reel „Kudo“), Polonezi op. 40 nr. 2 (Reel „Rëra“).
 
 Ripërdorime, 16.12.2026 (https://archive.org/details/musopen-chopin, CC0, kontrolluar 16.12.2026, më shumë se 14 ditë pas përdorimit të fundit): Nocturne op. 62 nr. 2 (Reel „Pema në dhjetor“), Mazurka op. 24 nr. 3 (Reel „Letra për Babadimrin“), Nocturne op. 32 nr. 1 (Reel „Hëna“).
+
+Kitarë akustike, 23.12.2026: Brylie Christopher Oxley, regjistrime të vetat me kitarë me tela najloni, **CC0 1.0** sipas faqes së secilit, kontrolluar 23.12.2026. E ngadalësuar 10% me pak jehonë. https://archive.org/details/BrylieChristopherOxleyGuitar20180409 : „2018-04-09“ (Reel „Si je?“, nga sekonda 92) dhe „2018-04-09e“ (Reel „ok.“, nga sekonda 38). https://archive.org/details/BrylieOxley-Guitar-2011.08 : „2011.08.05“ (Reel „E njëjta natë“, nga sekonda 110) dhe „2011.08.18“ (Reel „Provimi“, nga sekonda 135).
