@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const o={};for(const n of ['inati','audio','shkoj']){const p=await b.newPage();await p.goto('file://'+encodeURI(process.cwd()+'/'+n+'.html'));await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));o[n]=await p.evaluate(()=>{for(let t=0;t<TOT;t+=.5)frame(t);return{T:TOT,cut:CUT,pop:[...PP].map(x=>+(x-OF).toFixed(2)).filter(x=>x>=0).sort((a,b)=>a-b)}})}
+fs.writeFileSync('tinguj.json',JSON.stringify(o));console.log(JSON.stringify(o));await b.close()})()
