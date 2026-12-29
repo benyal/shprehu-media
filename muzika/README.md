@@ -106,3 +106,5 @@ Kitarë akustike, 27.12.2026: Brylie Christopher Oxley, **CC0 1.0**, kontrolluar
 Ripërdorime, 27.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin 14 ditë pas përdorimit të parë): „2018-04-09e“ (Reel „Më përqafo“, 7.1), „2011.08.18“ (Reel „Unë më keq“, 7.1) dhe „2018-03-22“ (Reel „Vallja“, 8.1).
 
 Ripërdorime, 28.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin 14 ditë pas përdorimit të parë): „2018-03-22a“ (Reel „Maska“, 8.1), „2018-04-09c“ (Reel „Vetëm“, 9.1) dhe „2018-04-26a“ (Reel „Ëndrra“, 9.1).
+
+Ripërdorime, 29.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin të paktën 14 ditë pas përdorimit të mëparshëm): „2018-01-19-03“ (Reel „Mirë se erdhe“, 10.1), „2018-04-26c“ (Reel „Fqinji“, 10.1), „2018-04-09d“ (Reel „Bora“, 11.1), „2018-05-06“ (Reel „Mendimi“, 11.1), „2018-04-26“ (Reel „Malli“, 12.1) dhe „2018-05-06a“ (Reel „Ditëlindja“, 12.1).
