@@ -28,7 +28,7 @@ Shprehu nuk është shërbim urgjence. Në rrezik, telefono 112.
 
 #shprehu #kepucet #shqip #shqiptaret #kosova #shqiperia #shendetimendor
 
-## 5.1.2027, 15:30 pushimi
+## 19.1.2027, 15:30 pushimi (ishte 5.1)
 „Erdha! Veç enët.“ „Veç rrobat.“ „Veç këtë mur.“ Dhe filmi mbaroi.
 
 Enët presin. Edhe nesër do të jenë aty.

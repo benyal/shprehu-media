@@ -16,3 +16,6 @@ Komenti i parë (ngjite): Si të shkoi dita sot? Po pyes seriozisht.
 Caption TikTok:
 „flasim një... tash?“ #shprehu #miqesia #shqip #shqiptaret #albanian
 Komenti i parë (ngjite): Kujt i ke thënë „flasim një ditë“? Shkruaji „hej“ sonte.
+
+## Reels (30.12.2026)
+13.1.2027 15:30 mberrita, 13.1 21:30 sishkoi, 14.1 21:30 lulja. Caption-et te posts/2027-01-<emri>/caption.md.

@@ -108,3 +108,5 @@ Ripërdorime, 27.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin 14 ditë pas 
 Ripërdorime, 28.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin 14 ditë pas përdorimit të parë): „2018-03-22a“ (Reel „Maska“, 8.1), „2018-04-09c“ (Reel „Vetëm“, 9.1) dhe „2018-04-26a“ (Reel „Ëndrra“, 9.1).
 
 Ripërdorime, 29.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin të paktën 14 ditë pas përdorimit të mëparshëm): „2018-01-19-03“ (Reel „Mirë se erdhe“, 10.1), „2018-04-26c“ (Reel „Fqinji“, 10.1), „2018-04-09d“ (Reel „Bora“, 11.1), „2018-05-06“ (Reel „Mendimi“, 11.1), „2018-04-26“ (Reel „Malli“, 12.1) dhe „2018-05-06a“ (Reel „Ditëlindja“, 12.1).
+
+Ripërdorime, 30.12.2026 (Brylie Christopher Oxley, CC0 1.0, dalin të paktën 14 ditë pas përdorimit të mëparshëm): „2018-01-14_-01“ (Reel „Do më mungosh“, 5.1; „Veç enët“ me të njëjtën këngë kaloi në 19.1), „2018-03-31b“ (Reel „Shkruaj kur të mbërrish“, 13.1), „2018-01-19-01“ (Reel „Si shkoi?“, 13.1), „2018-03-31c“ (Reel „Flasim një ditë“, 14.1), „2018-01-14_-05“ (Reel „S’kam fuqi sot“, 15.1) dhe „2018-01-19-02“ (Reel „Edhe një video“, 16.1).
