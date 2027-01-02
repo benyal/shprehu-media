@@ -1,0 +1,26 @@
+// sekreti: "s’i tregoj kujt"
+const VC={c:'#E4DCF6',z:46},MC={c:B,tc:'#fff',z:46},TC={c:'#F9D3E3',z:46},GC={c:'#FCE7A8',z:46},KC={c:'#FAD3C5',z:46};
+HAIR.tez=`<path d="M-62 18 C-78 -70 -34 -86 0 -80 C34 -86 78 -70 62 18 C54 -26 32 -46 0 -48 C-32 -46 -54 -26 -62 18Z" fill="${INK}"/><circle cx="-60" cy="30" r="9" fill="${G}" stroke="${INK}" stroke-width="4"/><circle cx="60" cy="30" r="9" fill="${G}" stroke="${INK}" stroke-width="4"/>`;
+const rri=(x,o)=>njeri(x,{lh:[x-72,440],rh:[x+72,440],...o});
+const fj=(t,a,d,x,y,s,z=110)=>t>a&&t<a+d?`<g transform="translate(${x},${y}) rotate(-6) scale(${S(P(t,a,.3))})"><text font-family="Anton" font-size="${z}" text-anchor="middle" fill="${R}" stroke="${INK}" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${s}</text></g>`:'';
+window.W0='#DCD6F2';window.F0='#C9B6DB';
+const dele=(x,y,t,z=1)=>`<g transform="translate(${x},${y}) scale(${z})"><circle r="96" fill="#FFE9A0" opacity="${.45+Math.sin(t*5)*.08}"/><path d="M-26 34 L-26 58 M22 34 L22 58" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M-44 28 C-72 20 -66 -16 -44 -18 C-42 -46 -8 -50 2 -34 C18 -50 50 -38 46 -14 C68 -6 62 30 38 30 C20 46 -24 46 -44 28Z" fill="#FFF8DC" stroke="${INK}" stroke-width="6"/><ellipse cx="52" cy="-16" rx="22" ry="18" fill="#4A4458" stroke="${INK}" stroke-width="5"/><circle cx="58" cy="-20" r="4" fill="#fff"/></g>`;
+const llam=(x,y,z=1)=>`<g transform="translate(${x},${y}) scale(${z})"><circle cy="-62" r="84" fill="#FFE9A0" opacity=".5"/>${L('M0 -40 L0 6 M-26 8 L26 8',9)}<path d="M-26 -92 L26 -92 L46 -38 L-46 -38Z" fill="${G}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/></g>`;
+const O1=[[0,'20:10'],[17,'20:30']],O2=[[0,'20:10'],[5.5,'20:12'],[9.4,'20:14'],[12.7,'20:15'],[14.2,'20:30']];
+film({cut:24.6,fund:3.6,l1:'kur dikush e ruan sekretin',l2:'kur dikush „s’i tregon kujt“',h:['Thuaja atij','që e ruan.'],p:'Ose fol pa emër.',nate:()=>0,
+ siper(t){const av=(a,b)=>t>a&&t<b,h=av(10.8,12.8)||av(16.5,17),j=h?Math.sin(t*12)*4:0,as=av(20,21.3);
+  let s=rri(330,{col:B,look:8,eyes:av(4,5.4)||av(7.8,9)||av(18,20)?'w':h||t>22.4?'^':'o',mouth:av(.5,2.3)||av(4.1,5.2)||av(7.9,8.8)||av(13.1,14.5)||as?fol(t):h?'open':t<2.6?'wob':'smile',dy:j});
+  s+=rri(560,{col:V,hair:'bun',look:av(17.4,21.6)?8:-8,eyes:av(18,20)?'w':h?'^':'o',mouth:av(2.7,3.7)||av(5.8,7.5)||av(14.9,16.3)||as||t>22.4&&t<24?fol(t):h?'open':'smile',dy:-j,...(av(9,17.2)?{rh:[668,436]}:{})});
+  if(av(9,17.2))s+=dele(700,396,t,S(P(t,9,.4))*.9);
+  if(t>16.9&&t<23){const o={col:'#C2477F',hair:'tez',look:t<21.4?-8:8,eyes:as?'h':'o',mouth:av(18.2,19.7)?fol(t):'flat'},x=t<21.4?mix(1260,860,E(P(t,16.9,1.1))):mix(860,1300,P(t,21.4,1.3));s+=t<18||t>21.4?ecje(x,t,9,o):rri(x,o)}
+  return base(0)+badge(285,158,step(t,O1),0,t)+zv(s)+BL(t,[[395,165,'fle me dritë ndezur',.5,2.4,{...MC,z:44}],[590,165,'edhe unë',2.6,3.8,VC],[395,165,'njëmend?!',4,5.4,MC],[590,165,'kam llambë dele',5.7,7.6,{...VC,z:44}],[395,165,'DELE?!',7.8,9,{...MC,z:54}],[752,318,'bee',9.4,10.6,{z:46}],[395,165,'HAHAHA',10.8,12.8,MC],[395,165,'mos i trego kujt',13,14.6,MC],[590,165,'as ti për delen',14.8,16.4,{...VC,z:44}],[790,165,'çka po flisni?',18.2,19.8,{...TC,sd:1}],[395,165,'asgjë!',20,21.3,MC],[590,165,'te unë mbetet',22.4,99,{...VC,z:46}]])},
+ poshte(t){const av=(a,b)=>t>a&&t<b,ur=av(15.2,16.7),j=ur?Math.abs(Math.sin(t*9))*-22:0;let s='';
+  const meo={col:B,look:8,eyes:av(15.2,19.8)?'w':'o',mouth:av(.5,2.3)||av(16.9,17.9)||av(21.5,23.4)?fol(t):t<4.2?'smile':'flat'};
+  if(t<4.3)s+=rri(330,meo);else if(t<5.8)s+=ecje(mix(330,-120,P(t,4.3,1.5)),t,9,{...meo,look:-8,mouth:'smile'});else if(t>13.9)s+=t<15?ecje(mix(-120,330,E(P(t,13.9,1.1))),t,9,meo):rri(330,{...meo,...(t>21.3?{rh:[408,404]}:{})});
+  if(t>21.3)s+=llam(418,400,S(P(t,21.3,.4))*.8);
+  const gj=t>14.4?-8:0,px=mix(510,545,E(P(t,21,.4)));
+  s+=rri(px,{col:V,hair:'bun',look:gj||(t<4.6?-8:8),eyes:ur?'^':t>21.5?'w':'o',mouth:av(2.7,4)||av(5.6,7.1)?fol(t):ur?'open':t>21.5?'wob':'smile',dy:j});
+  if(t>4.3){const o={col:'#C2477F',hair:'tez',look:gj||(t<9.2?-8:8),eyes:av(7.3,9)||t>21.5?'w':ur?'^':'o',mouth:av(7.5,8.9)||av(9.5,10.9)||av(18.3,19.5)?fol(t):ur?'open':t>21.5?'flat':'smile',dy:j*.8};const x=mix(1260,700,E(P(t,4.3,1.1)));s+=t<5.4?ecje(x,t,9,o):rri(700,o)}
+  if(t>8){const o={col:G,hair:'must',look:-8,eyes:av(11.1,12.5)||t>21.5?'w':ur?'^':'o',mouth:av(11.3,12.4)||av(12.8,14.2)||av(19.9,21.1)?fol(t):ur?'open':'flat',dy:j*1.1};const x=mix(1260,870,E(P(t,8,1.1)));s+=t<9.1?ecje(x,t,9,o):rri(870,o)}
+  return base(0)+badge(285,158,step(t,O2),0,t)+zv(s)+BL(t,[[395,165,'fle me dritë ndezur',.5,2.4,{...MC,z:44}],[545,165,'s’i tregoj kujt',2.6,4.1,VC],[545,165,'fle me dritë!',5.5,7.2,VC],[700,165,'kush është Drita?!',7.4,9.1,{...TC,z:44}],[700,165,'ka një Dritë!',9.4,11,{...TC,z:46}],[800,165,'martohen?!',11.2,12.5,{...GC,sd:1}],[800,165,'dasma të shtunën!',12.7,14.3,{...GC,sd:1,z:44}],[800,165,'URIME!!!',15.2,16.7,{...GC,sd:1,z:54}],[395,165,'për çka?',16.8,18,MC],[700,165,'për dasmën!',18.2,19.6,TC],[800,165,'me Dritën!',19.8,21.2,{...GC,sd:1}],[395,165,'Drita është llambë.',21.4,99,{...MC,z:46}]])},
+ fig:u=>head(410,40,{eyes:'^',mouth:'smile'})+dele(545,40,u+3,.8)+head(690,40,{hair:'bun',eyes:'^',mouth:'smile'})});
